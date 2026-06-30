@@ -1,0 +1,53 @@
+/* hakjhf */
+
+.menuicon{
+    width: 2%;
+}
+
+.logoicon{
+    width:11%;
+}
+.subscribeicon{
+    height: 47px;
+}
+
+.subscribebox{
+      padding: 7px 19px;
+}
+
+.subscribebox:hover{
+    background-color: yellow;
+}
+.navbuttons{
+    padding: 22px 35px;
+    text-decoration: none;
+    color: black;
+}
+.btn{
+    color: black;
+}
+
+.navbar-collapse{ 
+    flex-grow:1;
+}
+
+.navbar .container-fluid{
+    justify-content: baseline;
+}
+
+.mainbanner{
+    height:91vh ;
+    width: 100vw;
+    background-image: url(https://d36g7qg6pk2cm7.cloudfront.net/assets/landing_page/banner/christmas_2025_desktop-07f957660cd762bfe81a1431c736f49f98f09a90482f169c61aa855beec46a17.webp);
+    padding: 327px 163px;
+
+}
+
+.bookingcard{
+    height: 39vh;
+  width: 25vw;
+    display: flex;
+    background-color: white;
+    border-radius: 32px;
+    padding: 17px 32px;
+}
